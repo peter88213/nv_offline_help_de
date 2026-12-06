@@ -1,4 +1,4 @@
-[Project home page](../) > Changelog
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_offline_help_de plugin](../) > Changelog
 
 ------------------------------------------------------------------------
 
