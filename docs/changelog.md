@@ -10,6 +10,7 @@
 - Fixed help url generation.
 
 API: 5.63
+
 Based on novelibre 5.68.3
 
 
@@ -18,5 +19,6 @@ Based on novelibre 5.68.3
 - Help pages: nvhelp-de 5.68.3.
 
 API: 5.63
+
 Based on novelibre 5.68.2
 
