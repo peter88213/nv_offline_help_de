@@ -5,7 +5,7 @@
 ## Changelog
 
 
-### Version 5.69.2
+### Version 5.70.0
 
 - Help pages update (release 5.69.5)
 
