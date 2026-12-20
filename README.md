@@ -17,16 +17,16 @@ The plugin automatically redirects help requests to the locally installed help p
 
 ## Requirements
 
-- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.63+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.70+
 
 ## Download and install
 
 ### Default: Executable Python zip archive
 
-Download the latest release [nv_offline_help_de_v5.69.1.pyz](https://github.com/peter88213/nv_offline_help_de/raw/main/dist/nv_offline_help_de_v5.69.1.pyz) (13520 KB)
+Download the latest release [nv_offline_help_de_v5.70.0.pyz](https://github.com/peter88213/nv_offline_help_de/raw/main/dist/nv_offline_help_de_v5.70.0.pyz) (13531 KB)
 
-- Launch *nv_offline_help_de_v5.69.1.pyz* by double-clicking (Windows desktop),
-- or execute `python nv_offline_help_de_v5.69.1.pyz` (Windows), resp. `python3 nv_offline_help_de_v5.69.1.pyz` (Linux) on the command line.
+- Launch *nv_offline_help_de_v5.70.0.pyz* by double-clicking (Windows desktop),
+- or execute `python nv_offline_help_de_v5.70.0.pyz` (Windows), resp. `python3 nv_offline_help_de_v5.70.0.pyz` (Linux) on the command line.
 
 > **Important**
 >
@@ -42,9 +42,9 @@ Download the latest release [nv_offline_help_de_v5.69.1.pyz](https://github.com/
 
 ### Alternative: Zip file
 
-The package is also available in zip format: [nv_offline_help_de_v5.69.1.zip](https://github.com/peter88213/nv_offline_help_de/raw/main/dist/nv_offline_help_de_v5.69.1.zip) (13521 KB)
+The package is also available in zip format: [nv_offline_help_de_v5.70.0.zip](https://github.com/peter88213/nv_offline_help_de/raw/main/dist/nv_offline_help_de_v5.70.0.zip) (13532 KB)
 
-- Extract the *nv_offline_help_de_v5.69.1* folder from the downloaded zipfile "nv_offline_help_de_v5.69.1.zip".
+- Extract the *nv_offline_help_de_v5.70.0* folder from the downloaded zipfile "nv_offline_help_de_v5.70.0.zip".
 - Move into this new folder and launch *setup.py* by double-clicking (Windows/Linux desktop), 
 - or execute `python setup.py` (Windows), resp. `python3 setup.py` (Linux) on the command line.
 

@@ -25,7 +25,7 @@ import os
 class Plugin(PluginBase):
     """plugin class."""
     VERSION = '@release'
-    API_VERSION = '5.63'
+    API_VERSION = '5.70'
     DESCRIPTION = 'German offline help pages'
     URL = 'https://github.com/peter88213/nv_offline_help_de'
 

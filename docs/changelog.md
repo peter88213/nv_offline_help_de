@@ -5,6 +5,15 @@
 ## Changelog
 
 
+### Version 5.69.2
+
+- Help pages update (release 5.69.5)
+
+API: 5.70
+
+Based on novelibre 5.70.0
+
+
 ### Version 5.69.1
 
 - Help pages update (release 5.69.4)
